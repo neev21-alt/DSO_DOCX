@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Portfolio</h1>
+        <p>Hello! I am a Web Developer.</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>This is my personal portfolio website.</p>
+    </section>
+
+    <section>
+        <h2>My Projects</h2>
+        <p>Here are some of my projects.</p>
+    </section>
+
+</body>
+</html>
+
+
+this code is for selenium exp 4 (index.html)
