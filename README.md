@@ -1,5 +1,5 @@
 
-<!-- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -24,7 +24,7 @@
     </section>
 
 </body>
-</html> -->
+</html> 
 
 
 this code is for selenium exp 4 (index.html)
